@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.88px;
+    color: #17233D;
+    margin: 47px 0 0 42px;
+}
+
+main {
+    max-width: 50%;
+    display: inline-block;
+}
+
+a {
+    margin-right: 40px;
+    cursor: pointer;
+}
+
+button {
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border-width: 1px;
+    background-color: #6FBF44;
+    border-color: #4CB538;
+    border-style: solid;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+img {
+    width: 595.17822265625;
+    height: 500.0048828125;
+    margin: 150px 0 0 121px;
+
+}
+
+section {
+    display: inline-block;
+    margin: 80px 0 0 60px;
+    position: flex;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+p {
+    width: 493px;
+    height: 99px;
+    color: #4B505A;
+    margin-bottom: 40px;
+    max-width: 420px;
+    line-height: 33px;
+}
+
+.link {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    color: #6FBF44;
+
+}
+
+button:hover {
+    opacity: .6;
+}
+
+button:active {
+    opacity: .4;
+}
+
+a:hover {
+    opacity: .8;
+}
+
+.link:active {
+    opacity: .6;
+}
+
+@media screen and (max-width: 890px) {
+   
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* Faz os filhos do main (header e img) responderem ao flex do body */
+    main {
+        display: contents;
+        max-width: 100%;
+    }
+
+    /* 1º: Esconde os links e mantém só o botão "Sign up" no topo direito */
+    header {
+        order: 1;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        margin: 0 0 40px 0;
+    }
+
+    header a {
+        display: none;
+    }
+
+    /* 2º: Bloco de texto sobe para antes da imagem */
+    section {
+        order: 2;
+        display: block;
+        margin: 0;
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 30px;
+        line-height: 36px;
+        max-width: 100%;
+        margin-bottom: 24px;
+    }
+
+    p {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        margin: 0 auto 26px auto;
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .link {
+        margin-right: 0; /* Remove o margin-right: 40px da regra global de 'a' */
+        display: inline-block;
+    }
+
+    /* 3º: Imagem desce para baixo do texto */
+    img {
+        order: 3;
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        margin: 50px 0 0 0;
+    }
+
+
+}
